@@ -20,7 +20,7 @@ Before we proceed to the installation and usage guides, let us go over things Ea
 * Glass parts do not get cut out fully, some glass reflection effects remain on parts of glass that are supposed to be cut out
 * Because EasyCMS materials are mostly transparent to support Automation cutouts, some objects may appear through these materials
 # :spiral_notepad: Prerequisites
-* An installed instance of the Unity 2020.3 editor
+* An installed instance of the Unity 2020.3 editor (Unity 6000.3.2f1 for CMS 2026 Demo)
 * A reference of the CMS21 modding PDF Guide `Car Mechanic Simulator 2021\ModdingTools\PDFGuides\Car Mechanic Simulator 2021 Car Modding Guide.pdf` (You do **not** need to install CMS modding tools for Unity)
 * 3D editing software that supports Collada (.dae) and FBX (.fbx) files (Blender recommended)
 ## Also recommended
