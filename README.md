@@ -10,6 +10,7 @@ EasyCMS is a toolset created to simplify porting Automation creations exported t
 * [:building_construction: Setup](#building_construction-setup)
 * [:blue_car: Usage](#blue_car-usage)
 * [:oncoming_automobile: Extras](#oncoming_automobile-extras)
+* [:hammer_and_wrench: Note on Car Mechanic Simulator 2026 Demo](#hammer_and_wrench-note-on-car-mechanic-simulator-2026-demo)
 
 # :stop_sign: Limitations
 Before we proceed to the installation and usage guides, let us go over things EasyCMS **cannot** do:
@@ -114,3 +115,18 @@ To set up the axis, first navigate to the top menu and change `Transformation Or
 * Trunk: Rotate on the `Y` axis `90 degrees` to open the trunk forwards or `-90 degrees` for backwards. Hit `Ctrl+A`, then `Rotation`. Rotate on the `Y` axis `-90 degrees` or `90 degrees` depending on what you did earlier respectively. Ensure that rotating the object on the `Z` axis to **positive** values opens the trunk the correct way
 * Left Doors: Rotate on the `X` axis `-90 degrees`. Hit `Ctrl+A`, then `Rotation`. Rotate on the `X` axis `90 degrees`. Ensure that rotating the object on the `Y` axis to **negative** values opens the panel the correct way
 * Right Doors: Rotate on the `X` axis `90 degrees`. Hit `Ctrl+A`, then `Rotation`. Rotate on the `X` axis `-90 degrees`. Ensure that rotating the object on the `Y` axis to **negative** values opens the panel the correct way
+
+
+# :hammer_and_wrench: Note on Car Mechanic Simulator 2026 Demo
+EasyCMS partially works with CMS 26 Demo but requires some different steps and has limitations
+> [!WARNING]
+> Please note that <b><i>CMS 26 uses Unity 6000.3.2f1</i></b>, <b>NOT</b> Unity 2020.3
+
+* At this time it does not seem possible to add new cars to CMS 26 Demo, however replacing existing cars is possible by replacing the .cms bundle file
+* Before building the asset bundle you must include a `data.txt` file into your car's folder. The contents of the file are as follows:
+```ini
+[General]
+0x261=1
+```
+* The configuration files have also changed: `config.txt` from CMS 21 is not compatible with CMS 26, CMS 26 has parts of old `config.txt` split into a separate `carpartsconfig.txt`
+* CMS 26 cars seem to have a file called `partsLookup.bin`, presence of this file does not seem to be critical and its purpose and structure is not currently known
